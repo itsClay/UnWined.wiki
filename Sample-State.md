@@ -67,6 +67,7 @@ TODO: Sample State
   },
   errors: {
     login: ["Incorrect username/password combination"],
+    session: ["Invalid username/password"]
     wines: ["Wine cannot be blank", "Wine already exists"],
   },
   session: {
