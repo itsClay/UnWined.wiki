@@ -2,8 +2,13 @@ API Endpoints
 =====
 
 ### `users`
-- `GET api/users` - get information for sign in
+- `GET api/users` - get information for index
+- `GET api/users/:id` - get information for single user
 - `POST api/users` - sign up a new user
+
+### `session`
+- `POST api/session` - create new session
+- `DELETE api/session` - destroy current session
 
 ### `wines`
 
@@ -14,8 +19,10 @@ API Endpoints
 - `DELETE api/wines/:id` - remove a wine
 
 ### `reviews`
+- `GET api/reviews` - index of reviews (filter by recent) for feed
 - `POST api/reviews` - make a review
 - `DELETE api/reviews/` - delete a review
+- `GET api/users/:id/reviews` - get reviews by user
 
 Frontend Routes
 =====

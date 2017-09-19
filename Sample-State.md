@@ -36,19 +36,17 @@ TODO: Sample State
       1: {
         id: 1,
         username: "wine_enthusiast@yahoo.com",
-        reviews: [1, 4, 30]
       }
       2: {
         id: 2,
         username: "drinksmcgee@gmail.com",
-        reviews: [2, 39, 101]
       },
       3: {
         id: 3,
         username: "LikeAFineWine@aol.com",
-        reviews: [5, 7, 23]
       }
     },
+
     reviews: {
       1: {
         user_id: 1,
