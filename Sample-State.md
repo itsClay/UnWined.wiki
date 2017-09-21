@@ -59,7 +59,8 @@ TODO: Sample State
         wine_id: 2
         rating: 4,
         comment: "Simply amazing"
-      }
+      },
+      by_user_id: [2, 4, 6]
     }
   },
   ui: {
