@@ -21,6 +21,7 @@ API Endpoints
 ### `reviews`
 - `GET api/reviews` - index of reviews (filter by recent) for feed
 - `POST api/reviews` - make a review
+- `PATCH api/reviews/:id
 - `DELETE api/reviews/` - delete a review
 - `GET api/users/:id/reviews` - get reviews by user
 
