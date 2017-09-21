@@ -16,7 +16,6 @@ TODO: Database Schema
 | column name   | data type     | details      |
 | ------------- |:-------------:| ---------------------:|
 | id            | integer       | not null, primary key |
-| name      | string        | not null, indexed     |
 | vineyard | string | not null|
 | type | string | not null |
 | location | string | not null |
