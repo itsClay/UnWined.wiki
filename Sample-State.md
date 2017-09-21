@@ -7,7 +7,7 @@ TODO: Sample State
       1: {
         id: 1,
         vineyard: "Lewis",
-        type: "Cabernet Sauvignon",
+        wine_type: "Cabernet Sauvignon",
         location: "Napa, CA",
         year: 2017,
         reviews: [1, 3, 5],
@@ -16,7 +16,7 @@ TODO: Sample State
       2: {
         id: 2,
         vineyard: "Boscarelli",
-        type: "Sangiovese",
+        wine_type: "Sangiovese",
         location: "Montepulciano, Tuscany",
         year: 2011,
         reviews: [2, 7, 21],
@@ -25,7 +25,7 @@ TODO: Sample State
       3: {
         id: 3
         vineyard: "Morgon",
-        type: "Gamay",
+        wine_type: "Gamay",
         location: "Beaujolais, France",
         year: 2014,
         reviews: [5, 8, 21],
