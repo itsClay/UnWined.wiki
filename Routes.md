@@ -31,7 +31,7 @@ Frontend Routes
 - `/` - splash
 - `/login`
 - `/signup`
-- `/dashboard` - user feed (profile)
+- `/profile` - user feed (profile)
 - `/wines` - index of wines
 - `/wines/new` - create a wine
 - `/wines/:id` - shows a specific wine
