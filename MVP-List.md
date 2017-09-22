@@ -14,7 +14,7 @@
 - user can add a wine
 - user can edit a wine
     - delete functionality will not be made available
-BONUS: Search functionality for Wines
+- BONUS: Search functionality for Wines
 
 #### 5. Checkins / reviews
 - Adequate styling
