@@ -28,9 +28,10 @@ API Endpoints
 Frontend Routes
 =====
 
+- `/` - splash
 - `/login`
 - `/signup`
-- `/` - main user profile / feed
-- `/wines/` - index of wines
+- `/dashboard` - main user profile / feed
+- `/wines` - index of wines
 - `/wines/new` - create a wine
 - `/wines/:id` - shows a specific wine
