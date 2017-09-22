@@ -14,6 +14,7 @@
 - user can add a wine
 - user can edit a wine
     - delete functionality will not be made available
+BONUS: Search functionality for Wines
 
 #### 5. Checkins / reviews
 - Adequate styling
@@ -26,14 +27,15 @@
 - Adequate styling
 - Smooth, bug-free navigation
 - Adequate and appropriate seeds to demonstrate - the feature
-- user can view an index of most recent reviews
-- user can click another user to view all of their reviews
-- BONUS: user can add comments / likes to a review
+- user can view an index of all users most recent reviews - filtered
+- user can click another user to view all of their reviews. user#show
+- BONUS FEATURE: user can add comments / likes to a review
 
 
 #### 7. Profile
 - Adequate styling
 - Smooth, bug-free navigation
 - Adequate and appropriate seeds to demonstrate the feature
+- user can see an index of their check-ins
 - user can edit their check-ins from feed.
 - user can delete their check-ins from feed.
