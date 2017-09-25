@@ -23,7 +23,7 @@ TODO: Database Schema
 | created_at | string | not null |
 | updated_at | string | not null |
 
-## `reviews`
+## `checkins`
 
 | column name   | data type     | details      |
 | ------------- |:-------------:| ---------------------:|
