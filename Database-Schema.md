@@ -29,7 +29,7 @@ TODO: Database Schema
 | ------------- |:-------------:| ---------------------:|
 | id            | integer       | not null, primary key |
 | rating | integer | not null|
-| comment | string| not null |
+| comment | string|  |
 | wine_id | integer | not null, indexed, foreign key|
 | user_id | integer | not null, indexed, foreign key|
 | created_at | string | not null |
