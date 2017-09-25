@@ -37,4 +37,4 @@ TODO: Database Schema
 
 - `user_id` references `users`
 - `wine_id` references `wines`
-- index on `user_id` and `wine_id`, both `unique: true`
+- index on `user_id` and `wine_id` together
